@@ -2,22 +2,24 @@
 
 ### Why ?
 
-The feature of overriding the shards was created to leave the ability for the users to add a shard to the loaded ones loaded or edit an already existing one.
+The feature of overriding the shards was created to leave the ability for the users to add a shard to the loaded ones or edit an already existing one.
 
-<details><summary>My thoughts</summary>If you're asking whether or not it's because I'm too lazy to modify already existing ones, you'd be totally right.</details>
+<details>
+If you're asking whether or not it's because I'm too lazy to modify already existing ones, you'd be totally right.
+</details>
 
 ### How to override shards
 
 To start with, you're going to need to create a resource pack.
 
 #### Where to place/create the resource pack
-To do so, you'll need to move to your resourcepacks folder either in .minecraft or your instance.
+To do so, you'll need to move to your ```resourcepacks``` folder either in ```.minecraft``` or your instance.
 
 
 #### pack.mcmeta file
 For a resource pack, you'll need to place a [pack.mcmeta file](https://minecraft.fandom.com/wiki/Resource_pack#Contents) and have the assets folder where the overriding resources will be located.
 
-the pack.mcmeta file needs to be in the format:
+the ```pack.mcmeta``` file needs to be in the format:
 
 ```
 {
@@ -62,20 +64,20 @@ Example for multiple shards.
 ![shardMultiple](https://user-images.githubusercontent.com/78341107/200114011-c01c49cd-d377-43cd-b64c-77256be17d34.png)
 
 </details>
-<h5>Fields</h5>
+<h4>Fields</h4>
 
-###### name
+<h5>name</h5>
 the <b>name</b> is the same as the key used to access the shard,
 this key is used by the shard parser to see which shard the player is in (takes from the tab list header).
 
 the field accepts String literals
 
-###### offName
+<h5>offName</h5>
 <b>offName</b> is the name considered official.
 It is currently used by the Discord Rich Presence to say which shard the player is on but more elegantly.
 
 the field accepts String literals
-###### shardType
+<h4>shardType</h4>
 <b>shardType</b> can only be one of 4 strings
 
 <b>overworld</b>, <b>dungeon</b>, <b>strike</b> or <b>minigame</b>
@@ -84,7 +86,7 @@ the field accepts String literals
 
 the field accepts String literals of <b>overworld</b>, <b>dungeon</b>, <b>strike</b> or <b>minigame</b>
 
-###### maxChests
+<h4>maxChests</h4>
 <b>maxChests</b> is a <b>non required field</b> if the type isn't strike, if it is however,
 you'll need to set it to either 0 (mod will take is as unknown and won't render it) or a number above (will render it.)
 
@@ -93,7 +95,7 @@ the field accepts integers.
 #### How to apply my changes
 ##### There are multiple ways to reload resource packs, the main ones being:
 
- - Pressing the keys: F3 + T on your keyboard at the same time.
+ - Pressing the keys: ```F3``` and ```T``` on your keyboard at the same time.
 
  - Closing the resource pack screen having added/removed/moved an active resource pack.
 
