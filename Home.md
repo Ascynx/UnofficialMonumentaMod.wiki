@@ -1,1 +1,1 @@
-Welcome to the UnofficialMonumentaMod wiki!
+Welcome to Ascynx's Unofficial Monumenta Mod documentation.
