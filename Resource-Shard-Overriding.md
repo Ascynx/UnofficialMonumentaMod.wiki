@@ -89,3 +89,12 @@ the field accepts String literals of <b>overworld</b>, <b>dungeon</b>, <b>strike
 you'll need to set it to either 0 (mod will take is as unknown and won't render it) or a number above (will render it.)
 
 the field accepts integers.
+
+#### How to apply my changes
+##### There are multiple ways to reload resource packs, the main ones being:
+
+ - Pressing the keys: F3 + T on your keyboard at the same time.
+
+ - Closing the resource pack screen having added/removed/moved an active resource pack.
+
+ - Closing and reopening Minecraft.
