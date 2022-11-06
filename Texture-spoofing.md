@@ -13,7 +13,8 @@ that file will contain every spoofed item.
 {
   "original item display name": {
     "item": "item as id",
-    "displayName": "the item you want to spoof's name"
+    "displayName": "the item you want to spoof's name",
+    "override": true|false
   }
 }
 ```
@@ -31,6 +32,13 @@ Item is the id of the item as ``namespace:item_name`` which most of the time wil
 
 displayName is the name of the item you want to take the texture of <b>with capitals and spaces</b>
 
+<h5>override</h5>
+
+override is only really useful when rendering elytras or for the head slots, it will tell the mod that you still want the normal armor piece to render as well as the spoofed object.
+
+
+accepts a boolean (on true will allow the render of armor under the spoofed item)
+
 #### Example
 for example:
 I want to spoof my cutter of eons with the texture of the Sword of the Exiled.
@@ -40,7 +48,8 @@ I will add to my file:
 {
   "cutter of eons": {
     "item": "minecraft:diamond_sword",
-    "displayName": "Sword of the Exiled"
+    "displayName": "Sword of the Exiled",
+    "override": false
   }
 }
 ```
