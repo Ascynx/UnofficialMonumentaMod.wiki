@@ -6,7 +6,7 @@ Currently locations are only used either in the discord rich presence or locatio
 
 Those locations are stored as a resource in unofficial-monumenta/overrides/locations.json
 
-to create a resource pack see [the shard override documentation](https://github.com/Ascynx/UnofficialMonumentaMod/wiki/Resource-Shard-Overriding#how-to-override-shards){:target="_blank"}
+to create a resource pack see [the shard override documentation](https://github.com/Ascynx/UnofficialMonumentaMod/wiki/Resource-Shard-Overriding#how-to-override-shards)
 
 ## File format
 the main file format is:
