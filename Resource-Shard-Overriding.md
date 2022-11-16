@@ -9,7 +9,7 @@ If you're asking whether or not it's because I'm too lazy to modify already exis
 </details>
 
 ### How to override shards
-<span id="resourcepack"></span>
+
 To start with, you're going to need to create a resource pack.
 
 #### Where to place/create the resource pack
