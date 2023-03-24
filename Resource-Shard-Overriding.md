@@ -5,6 +5,7 @@
 The feature of overriding the shards was created to leave the ability for the users to add a shard to the loaded ones or edit an already existing one.
 
 <details>
+<summary>Note</summary>
 If you're asking whether or not it's because I'm too lazy to modify already existing ones, you'd be totally right.
 </details>
 
@@ -52,16 +53,30 @@ the format of ```shards.json``` is as follows:
 }
 
 ```
+
+**AS OF 1.8.2, the format changed to**
+```json
+{
+    "shard_name": {
+        "name": "the shard's name (see in tab list)",
+        "officialName": "official name (non tab list name)",
+        "shardType": "the type of the shard as a uppercase string",
+        "maxChests": "either a number or nothing",
+        "canBeDelveBounty": "a boolean that will tell the mod that this shard has localization for delve bounties"
+    }
+}
+```
+
 <details>
 <summary><b>Examples</b></summary>
 Example for a single shard.
 
-![shardSingle](https://user-images.githubusercontent.com/78341107/201746034-d053c3a4-66e0-436a-8f00-ac2d788a495f.png)
+![a single shard](https://user-images.githubusercontent.com/78341107/227544588-71f4f831-d0dc-4247-b3a3-6cdfac96955a.png)
 
 
 Example for multiple shards.
 
-![shardMultiple](https://user-images.githubusercontent.com/78341107/201746179-370e93cd-bbc6-413b-b90f-645e264d1ba1.png)
+![multiple shards](https://user-images.githubusercontent.com/78341107/227544898-0471c76c-1025-4910-9568-d700f645ed82.png)
 
 </details>
 <h4>Fields</h4>
@@ -82,15 +97,18 @@ the field accepts String literals
 
 <b>OVERWORLD</b>, <b>DUNGEON</b>, <b>STRIKE</b> or <b>MINIGAME</b>
 
-(if you want to trigger the chestCountOverlay, you'll require to set the type as "STRIKE")
-
 the field accepts String literals of <b>OVERWORLD</b>, <b>DUNGEON</b>, <b>STRIKE</b> or <b>MINIGAME</b>
 
 <h4>maxChests</h4>
-<b>maxChests</b> is a <b>non required field</b> if the type isn't strike, if it is however,
-you'll need to set it to either 0 (mod will take is as unknown and won't render it) or a number above (will render it.)
+<b>maxChests</b> is a <b>non required field</b>,
+you can set it to either 0 (mod will take is as unknown and won't render it) or a number above (will render it.), if it is null or isn't defined then the mod will take it as the shard is not a strike
 
 the field accepts integers.
+
+<h4></h4>
+<b>canBeDelveBounty</b> is a <b>non required field</b>, it defines whether or not the shard can have a delve bounty tied to it.
+
+the field accepts a boolean. (true or false)
 
 #### How to apply my changes
 ##### There are multiple ways to reload resource packs, the main ones being:
